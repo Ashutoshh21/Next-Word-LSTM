@@ -1,5 +1,7 @@
 # 🕵️‍♂️ Sherlock Holmes Next-Word Predictor (PyTorch LSTM)
 
+![Gradio Web UI](screenshots/gradio-ui.png)
+
 A modular, end-to-end sequence language model built from scratch using **PyTorch** and deployed locally via an interactive **Gradio** web interface. The network is trained on Arthur Conan Doyle's *The Adventures of Sherlock Holmes* to predict succeeding tokens based on historical sequence contexts.
 
 ## 🚀 Key Engineering & Architecture Highlights
@@ -14,13 +16,15 @@ A modular, end-to-end sequence language model built from scratch using **PyTorch
 ## 🛠️ Project Structure
 ```text
 Next-word-LSTM/
- ├── Dataset/      # Raw text corpus source files (Sherlock Holmes)
- ├── app/          # Dedicated production app directory housing the Gradio script
- │    └── app.py   # Live dashboard execution logic
- ├── models/       # Vocabulary index dictionary (vocab.pkl) and model weights (.pth)
- ├── notebook/     # Google Colab experimentation logs and hyperparameter graphs
- ├── .gitignore    # Safe version control filter mapping
- └── README.md     # Engineering documentation and run guides
+ ├── Dataset/          # Raw text corpus source files (Sherlock Holmes)
+ ├── app/              # Dedicated production app directory housing the Gradio script
+ │    └── app.py       # Live dashboard execution logic
+ ├── models/           # Vocabulary index dictionary (vocab.pkl) and model weights (.pth)
+ ├── notebook/         # Google Colab experimentation logs and hyperparameter graphs
+ ├── screenshots/      # Application interface assets for visual documentation
+ │    └── gradio-ui    # Live preview image of the web interface
+ ├── .gitignore        # Safe version control filter mapping
+ └── README.md         # Engineering documentation and run guides
 ```
 
 ## 💻 How to Run Locally
@@ -41,4 +45,3 @@ Next-word-LSTM/
    python app/app.py
    ```
    *Note: Relative pathing remains clean because the operational execution context starts right from the repository root.*
-
