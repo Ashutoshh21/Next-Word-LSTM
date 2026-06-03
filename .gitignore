@@ -1,0 +1,17 @@
+# Ignore macOS system folder attributes
+.DS_Store
+**/.DS_Store
+
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+# Ignore Jupyter Notebook automatic backup checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Ignore local virtual environments or hidden config keys if any
+env/
+venv/
+.env
+
